@@ -12,3 +12,4 @@ The implementations inside the functions are mine.
 - [`ghost-gobble-arcade-game`](solutions/python/ghost-gobble-arcade-game) — booleans and comparison operators
 - [`currency-exchange`](solutions/python/currency-exchange) — arithmetic, floor division, and percentages
 - [`meltdown-mitigation`](solutions/python/meltdown-mitigation) — conditionals, comparison operators, and boolean logic
+- [`black-jack`](solutions/python/black-jack) — conditionals, comparisons, and tuple returns
