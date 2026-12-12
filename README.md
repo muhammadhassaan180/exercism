@@ -13,3 +13,4 @@ The implementations inside the functions are mine.
 - [`currency-exchange`](solutions/python/currency-exchange) — arithmetic, floor division, and percentages
 - [`meltdown-mitigation`](solutions/python/meltdown-mitigation) — conditionals, comparison operators, and boolean logic
 - [`black-jack`](solutions/python/black-jack) — conditionals, comparisons, and tuple returns
+- [`little-sisters-essay`](solutions/python/little-sisters-essay) — string methods and text cleanup
