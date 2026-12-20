@@ -14,3 +14,4 @@ The implementations inside the functions are mine.
 - [`meltdown-mitigation`](solutions/python/meltdown-mitigation) — conditionals, comparison operators, and boolean logic
 - [`black-jack`](solutions/python/black-jack) — conditionals, comparisons, and tuple returns
 - [`little-sisters-essay`](solutions/python/little-sisters-essay) — string methods and text cleanup
+- [`little-sisters-vocab`](solutions/python/little-sisters-vocab) — string prefixes, joins, and suffix handling
